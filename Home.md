@@ -49,7 +49,7 @@ To create custom fields for client details, please follow the steps outlined bel
 
 Ensure that you added all the highlighted fields in the Invoice. Navigate to **Invoices** > **New Invoice**.
 
-    ![invoice_mandatory_details](https://github.com/web-vision/invoice-ninja-xrechnung/blob/main/docs/invoice_mandatory_details.png)
+![invoice_mandatory_details](https://github.com/web-vision/invoice-ninja-xrechnung/blob/main/docs/invoice_mandatory_details.png)
 
 ## Installation
 In the root directory run the following commands using the command line
