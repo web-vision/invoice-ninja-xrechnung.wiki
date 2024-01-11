@@ -57,5 +57,3 @@ In the root directory run the following commands using the command line
 `composer update webvision/ninja-xrechnung --no-cache`
 
 `php artisan cache:clear && php artisan config:clear && php artisan route:clear`
-
-Once the installation is completed try to create a user or update the existing one and add value o
